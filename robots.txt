@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://flowplacastle.github.io/game-resource-orchestrator-windows-suppresses/sitemap.xml
